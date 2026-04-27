@@ -2,7 +2,7 @@ name: Briefing éco quotidien
 
 on:
   schedule:
-    - cron: "30 10 * * 1-5"   # lundi–vendredi à 10h30 UTC
+    - cron: "0 16 * * 1-5"    # lundi–vendredi à 06h00 heure Tahiti (UTC-10)
   workflow_dispatch:            # déclenchement manuel depuis GitHub
 
 jobs:
